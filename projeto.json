@@ -1,0 +1,10 @@
+{
+  "nome": "Saldo do Dia a Dia",
+  "linguagem": "Python",
+  "descricao": "Registra receitas e despesas e calcula saldo.",
+  "execucao": "python app.py --db amostra.sqlite3 adicionar receita Salario 1000.00",
+  "teste": [
+    "python",
+    "teste.py"
+  ]
+}
